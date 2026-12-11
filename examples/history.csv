@@ -1,0 +1,8 @@
+ticket,seq,status
+P-12,1,open
+P-13,1,open
+P-12,4,open
+P-12,2,closed
+P-12,3,closed
+P-13,2,closed
+P-12,5,closed
